@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière | Creative Agency</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">Lumi<span>ère.</span></a>
+
+            <nav class="navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Section 1: Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">CREATIVE IDEAS. MEANINGFUL RESULTS.</p>
+
+                <h1>Make Your Vision<br>Come to Life.</h1>
+
+                <p class="hero-description">
+                    We create thoughtful digital experiences that help your brand
+                    stand out and connect with the people who matter.
+                </p>
+
+                <a href="#contact" class="button">Get Started</a>
+            </div>
+        </section>
+
+        <!-- Section 2: About Us -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" alt="Creative workspace">
+                </div>
+
+                <div class="about-content">
+                    <p class="eyebrow">GET TO KNOW US</p>
+
+                    <h2>We Turn Great Ideas Into Beautiful Experiences.</h2>
+
+                    <p>
+                        Lumière is a creative agency that believes good design
+                        makes a difference. We bring strategy, creativity, and
+                        technology together to build clear and memorable
+                        experiences for growing brands.
+                    </p>
+
+                    <p>
+                        Our goal is simple: understand your vision, care about
+                        every detail, and create work that moves your business forward.
+                    </p>
+
+                    <a href="#services" class="button button-dark">Read More</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 3: Our Services -->
+        <section class="services section-padding" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT WE DO</p>
+                    <h2>Our Services</h2>
+                    <p>Creative solutions designed around your goals.</p>
+                </div>
+
+                <div class="service-cards">
+
+                    <!-- Card 1 -->
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=700&q=85" alt="Web Design">
+
+                        <div class="service-card-content">
+                            <h3>Web Design</h3>
+
+                            <p>
+                                Clean, modern, and user-friendly websites
+                                that make a strong first impression.
+                            </p>
+
+                            <a href="#contact" class="text-link">Learn More →</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=700&q=85" alt="Brand Identity">
+
+                        <div class="service-card-content">
+                            <h3>Brand Identity</h3>
+
+                            <p>
+                                Build a recognizable brand with a clear
+                                visual identity and a consistent voice.
+                            </p>
+
+                            <a href="#contact" class="text-link">Learn More →</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=700&q=85" alt="Digital Marketing">
+
+                        <div class="service-card-content">
+                            <h3>Digital Marketing</h3>
+
+                            <p>
+                                Reach the right audience and grow your
+                                online presence with thoughtful campaigns.
+                            </p>
+
+                            <a href="#contact" class="text-link">Learn More →</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Contact Us -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S TALK</p>
+                    <h2>Contact Us</h2>
+                    <p>Have a project in mind? Tell us a little about it.</p>
+                </div>
+
+                <form class="contact-form" action="#" method="post">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this about?">
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="button submit-button">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <a href="#home" class="logo footer-logo">
+                Lumi<span>ère.</span>
+            </a>
+
+            <p class="copyright">
+                © 2026 Lumière Creative Agency. All rights reserved.
+            </p>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
